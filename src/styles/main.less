@@ -1,0 +1,81 @@
+@fontePrincipal: Roboto, sans-serif;
+@fonteDoTitulo: Lobster, cursive;
+@corDoTexto: #fff;
+@corDeFundo: #eb3b5a;
+@corDoBotao: #fa8728;
+@corDoTextoDoBotao: #000;
+
+body {
+    background-color: @corDeFundo;
+    font-family: @fontePrincipal;
+    color: @corDoTexto;
+}
+
+h1 {
+    font-family: @fonteDoTitulo;
+    font-size: 3em;
+}
+
+main {
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    font-size: 2rem;
+    text-align: center;
+}
+
+button {
+    padding: 0.5rem 0.725rem;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    border-radius: 0.5rem;
+    background-color: @corDoBotao;
+    color: @corDoTexto;
+    font-family: @fontePrincipal;
+    border: none;
+}
+
+input {
+    display: block;
+    margin: 1rem auto 0;
+    font-size: 2rem;
+    max-width: 120px;
+    border: none;
+    background-color: transparent;
+    text-align: center;
+    color: @corDoTexto;
+    border-bottom: 0.5rem solid #fff;
+
+    &:focus {
+        outline: transparent;
+    }
+
+    &:-webkit-autofill,
+    &:-webkit-autofill:hover,
+    &:-webkit-autofill:focus,
+    &:-webkit-autofill:active {
+        -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+        -webkit-text-fill-color: @corDoTexto;
+        transition: background-color 5000s ease-in-out 0s;
+    }
+}
+
+.resultado {
+    padding: 1rem;
+    margin-top: 120px;
+    text-align: center;
+    border: 0.5rem dotted #fff;
+    margin: 2rem auto;
+    max-width: 20rem;
+    font-size: 1rem;
+    font-weight: 300;
+    display: none;
+
+    span {
+        font-weight: bold;
+        font-size: 3em;
+        display: block;
+    }
+}
